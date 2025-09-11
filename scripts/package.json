@@ -1,0 +1,16 @@
+{
+  "name": "ebook-search-builder",
+  "version": "1.0.0",
+  "description": "Builds search index for the ebook treasure chest",
+  "main": "build-index.js",
+  "scripts": {
+    "build": "node build-index.js"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "lunr": "^2.3.9",
+    "pinyin": "^3.1.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
